@@ -40,4 +40,3 @@ MyData is focused on consents because:
 -   the same consent management framework can also be used with minor modification for notifications and assignments
     
 -   human and machine readable standardized consents unite technical data management systems, legislative frameworks, and the human perspective
-> Written with [StackEdit](https://stack
