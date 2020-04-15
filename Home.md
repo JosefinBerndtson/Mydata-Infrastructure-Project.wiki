@@ -3,7 +3,7 @@
 
 ## What do we want to do - and why?
 
-  We aim to create an open source standard on giving and revoking consent while data-charing/circulating from an individual point of view. The goal is to state a technical standard regarding consent and revoke that can be used by anyone.
+  We aim to create an open source standard on giving and revoking consent while data-sharing/circulating from an individual point of view. The goal is to state a technical standard regarding consent and revoke that can be used by anyone.
 
 We have seen other initiatives using specific data e.i. cv-data. Our project is data independent - general. We think the benefit for society is if we travel FROM CUSTOM TO GENERAL, we want one solution to rule them all.
 
